@@ -1,0 +1,74 @@
+{
+  "model": "improved",
+  "dataset": "brain",
+  "seed": 42,
+  "epochs": 50,
+  "batch_size": 32,
+  "lr": 0.001,
+  "img_size": 64,
+  "params": 222852,
+  "train_time_s": 962.1,
+  "model_size_mb": 2.749,
+  "accuracy": 0.8098159509202454,
+  "macro_precision": 0.8604469740439464,
+  "macro_recall": 0.8138988932815152,
+  "macro_f1": 0.8108354547239551,
+  "macro_specificity": 0.9375293137813919,
+  "per_class": {
+    "glioma": {
+      "precision": 0.9922480620155039,
+      "recall": 0.6095238095238096,
+      "f1": 0.7551622418879056,
+      "specificity": 0.9983471074380166,
+      "support": 210
+    },
+    "meningioma": {
+      "precision": 0.9371069182389937,
+      "recall": 0.7163461538461539,
+      "f1": 0.8119891008174387,
+      "specificity": 0.9835255354200988,
+      "support": 208
+    },
+    "notumor": {
+      "precision": 0.5961538461538461,
+      "recall": 0.96875,
+      "f1": 0.7380952380952381,
+      "specificity": 0.797752808988764,
+      "support": 192
+    },
+    "pituitary": {
+      "precision": 0.9162790697674419,
+      "recall": 0.9609756097560975,
+      "f1": 0.9380952380952381,
+      "specificity": 0.9704918032786886,
+      "support": 205
+    }
+  },
+  "confusion_matrix": [
+    [
+      128,
+      5,
+      71,
+      6
+    ],
+    [
+      1,
+      149,
+      47,
+      11
+    ],
+    [
+      0,
+      5,
+      186,
+      1
+    ],
+    [
+      0,
+      0,
+      8,
+      197
+    ]
+  ],
+  "report": "              precision    recall  f1-score   support\n\n      glioma     0.9922    0.6095    0.7552       210\n  meningioma     0.9371    0.7163    0.8120       208\n     notumor     0.5962    0.9688    0.7381       192\n   pituitary     0.9163    0.9610    0.9381       205\n\n    accuracy                         0.8098       815\n   macro avg     0.8604    0.8139    0.8108       815\nweighted avg     0.8658    0.8098    0.8117       815\n"
+}

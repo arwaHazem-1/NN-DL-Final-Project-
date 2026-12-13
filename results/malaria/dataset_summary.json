@@ -1,0 +1,24 @@
+{
+  "dataset": "malaria",
+  "duplicates_removed": 0,
+  "total_after_dedup": 27558,
+  "sizes": {
+    "train": 19290,
+    "val": 4134,
+    "test": 4134
+  },
+  "per_class": {
+    "test": {
+      "Parasitized": 2067,
+      "Uninfected": 2067
+    },
+    "train": {
+      "Parasitized": 9645,
+      "Uninfected": 9645
+    },
+    "val": {
+      "Parasitized": 2067,
+      "Uninfected": 2067
+    }
+  }
+}

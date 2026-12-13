@@ -1,0 +1,49 @@
+{
+  "model": "arch6_aug",
+  "dataset": "malaria",
+  "seed": 42,
+  "epochs": 50,
+  "batch_size": 32,
+  "lr": 0.001,
+  "img_size": 64,
+  "params": 222081,
+  "train_time_s": 1036.9,
+  "model_size_mb": 2.724,
+  "accuracy": 0.951378809869376,
+  "macro_precision": 0.9513789155171413,
+  "macro_recall": 0.9513788098693758,
+  "macro_f1": 0.9513788070243602,
+  "macro_specificity": 0.9513788098693758,
+  "per_class": {
+    "Uninfected": {
+      "precision": 0.9511605415860735,
+      "recall": 0.9516207063376875,
+      "f1": 0.9513905683192261,
+      "specificity": 0.9511369134010643,
+      "support": 2067
+    },
+    "Parasitized": {
+      "precision": 0.9515972894482091,
+      "recall": 0.9511369134010643,
+      "f1": 0.9513670457294943,
+      "specificity": 0.9516207063376875,
+      "support": 2067
+    }
+  },
+  "confusion_matrix": [
+    [
+      1967,
+      100
+    ],
+    [
+      101,
+      1966
+    ]
+  ],
+  "report": "              precision    recall  f1-score   support\n\n  Uninfected     0.9512    0.9516    0.9514      2067\n Parasitized     0.9516    0.9511    0.9514      2067\n\n    accuracy                         0.9514      4134\n   macro avg     0.9514    0.9514    0.9514      4134\nweighted avg     0.9514    0.9514    0.9514      4134\n",
+  "binary_recall": 0.9511369134010643,
+  "binary_precision": 0.9515972894482091,
+  "binary_f1": 0.9513670457294943,
+  "binary_specificity": 0.9516207063376875,
+  "inference_time_s": 0.0025050272950011276
+}
