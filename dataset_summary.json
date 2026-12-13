@@ -1,0 +1,30 @@
+{
+  "dataset": "brain",
+  "duplicates_removed": 187,
+  "total_after_dedup": 7013,
+  "sizes": {
+    "train": 4614,
+    "val": 815,
+    "test": 1584
+  },
+  "per_class": {
+    "test": {
+      "glioma": 386,
+      "meningioma": 398,
+      "notumor": 400,
+      "pituitary": 400
+    },
+    "train": {
+      "glioma": 1190,
+      "meningioma": 1178,
+      "notumor": 1089,
+      "pituitary": 1157
+    },
+    "val": {
+      "glioma": 210,
+      "meningioma": 208,
+      "notumor": 192,
+      "pituitary": 205
+    }
+  }
+}
